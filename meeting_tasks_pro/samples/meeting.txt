@@ -1,0 +1,5 @@
+Priya: The demo is on Friday, so this is urgent. Ravi, please fix the login bug by Wednesday.
+Ravi: Okay, I will fix it.
+Priya: Anita was going to write the release notes, but Karan will do them now, by Thursday.
+Priya: We are dropping the old dashboard work.
+Karan: Someone should also update the FAQ when there is time.
