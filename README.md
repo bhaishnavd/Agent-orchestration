@@ -132,15 +132,9 @@ Example task (illustrative):
 }
 ```
  
-## 9. Screenshots / Demo
+
  
-_To be added._ Save images in a `docs/` folder and link them like this:
- 
-    ![Task board](docs/task-board.png)
- 
-Demo video: _link to be added_
- 
-## 10. Future Improvements
+## 9. Future Improvements
  
 - Show clear messages for API and network errors
 - Detect speakers in audio
@@ -149,7 +143,7 @@ Demo video: _link to be added_
 - Add login before hosting it online
 - Add a FastAPI backend with documented endpoints
  
-## 11. Author
+## 10. Author
  
 **Bhaishnav D**
 - GitHub: https://github.com/bhaishnavd
